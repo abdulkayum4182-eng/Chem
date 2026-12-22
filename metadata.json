@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Wolff-Kishner Reduction Mechanism",
+  "description": "High-fidelity vector replication of the Wolff-Kishner reduction reaction and three-step organic chemistry mechanism diagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
